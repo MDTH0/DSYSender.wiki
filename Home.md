@@ -4,7 +4,7 @@
 ## Confirmed Supported Games:
 
 
-***
+
 ### Resident Evil Requiem
 ***
 Mod Page: [Resident Evil Requiem Adaptive Triggers Mod by Lunatii](https://www.nexusmods.com/residentevilrequiem/mods/42)
