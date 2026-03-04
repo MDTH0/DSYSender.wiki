@@ -1,7 +1,7 @@
 # Welcome to the DSYSender Wiki!
 ## DSYSender is a compatibility UDP Client made for Linux to allow values from Dualsense mods for games to be forwarded to DualsenseY-v2
 
-## **Confirmed Supported Games:**
+## **Confirmed Supported Mods:**
 
 
 
